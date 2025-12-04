@@ -1,1 +1,0 @@
-# Awesome Event Extraction
